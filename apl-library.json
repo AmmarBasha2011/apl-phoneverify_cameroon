@@ -1,0 +1,20 @@
+{
+  "name": "phoneverify_cameroon",
+  "package": "phoneverify-cameroon",
+  "version": "1.0.0",
+  "title": "مكتبة phoneverify_cameroon للغة APL",
+  "description": "مكتبة phoneverify_cameroon للغة APL. كلمات عربية للغة APL تلف حزمة phoneverify_cameroon.",
+  "entry": "phoneverify_cameroon_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "phoneverify-cameroon"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "phoneverify_cameroon"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-phoneverify_cameroon"
+}
