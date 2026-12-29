@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة phoneverify_cameroon للغة APL
 
 مكتبة phoneverify_cameroon للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `phoneverify_cameroon`.
